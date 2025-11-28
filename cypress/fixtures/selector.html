@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Select Queue</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    #queue-list button {
+      display: block;
+      margin: 8px 0;
+      padding: 10px;
+      color: black;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 250px;
+      text-align: left;
+    }
+
+    #results-table {
+      width: 100%;
+      margin-top: 20px;
+      border-collapse: collapse;
+      display: none;
+    }
+
+    #results-table th, #results-table td {
+      border: 1px solid #ccc;
+      padding: 8px;
+    }
+
+    #results-table th {
+      background: #f0f0f0;
+    }
+
+    #report {
+      display: none;
+      font-size: 16px;
+      background: #eee;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Select a Queue</h1>
+
+  <div id="queue-list"></div>
+
+  <div id="selection" data-queue=""></div>
+
+  <h2 id="result-title" style="display:none;">Results</h2>
+
+  <pre id="report"></pre>
+
+  <table id="results-table">
+    <thead>
+      <tr>
+        <th>Token ID</th>
+        <th>Profile Name</th>
+        <th>Deliverable ID</th>
+        <th>Participant Product ID</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="results-body"></tbody>
+  </table>
+
+</body>
+</html>
